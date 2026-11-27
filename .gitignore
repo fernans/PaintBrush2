@@ -1,0 +1,17 @@
+# Old internal snapshot and backup/reference copies (not published)
+old_estable/
+Copia de */
+Copia de config.xml
+Backup_old/
+
+# IDE / editor local files
+.vs/
+.idea/
+*.user
+*.suo
+*.tmp
+~$*
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
